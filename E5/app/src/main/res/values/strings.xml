@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">E5 Editor de fotos</string>
+    <string name="sin_foto">Todavía no has elegido ninguna foto</string>
+    <string name="info_foto">Foto cargada: %1$d × %2$d px</string>
+    <string name="elegir">Elegir foto</string>
+    <string name="gris">Escala de grises</string>
+    <string name="brillo">Brillo: %1$d</string>
+    <string name="contraste">Contraste: %1$s</string>
+    <string name="rotar">Rotar 90°</string>
+    <string name="titulo_exportar">Exportar</string>
+    <string name="calidad">Calidad: %1$d</string>
+    <string name="comparar">Comparar JPEG, PNG y WebP</string>
+    <string name="medidas">Imagen de %1$d × %2$d px</string>
+    <string name="jpeg">JPEG</string>
+    <string name="png">PNG</string>
+    <string name="webp">WebP</string>
+    <string name="guardar">Guardar en la galería (Pictures/UD3)</string>
+    <string name="guardada">Guardada en Pictures/UD3: %1$s</string>
+    <string name="primero_foto">Primero elige una foto</string>
+    <string name="error_cargar">No se pudo cargar la foto</string>
+    <string name="error_guardar">No se pudo guardar la foto</string>
+    <string name="requiere_android10">Guardar en la galería necesita Android 10 o superior</string>
+    <string name="desc_imagen">Foto que se está editando</string>
+    <string name="desc_brillo">Brillo</string>
+    <string name="desc_contraste">Contraste</string>
+    <string name="desc_calidad">Calidad de compresión</string>
+</resources>

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">E4 Grabadora</string>
+    <string name="titulo">Notas de voz</string>
+    <string name="listo">Pulsa Grabar para empezar</string>
+    <string name="grabar">Grabar</string>
+    <string name="parar">Parar</string>
+    <string name="escuchar">Escuchar la última nota</string>
+    <string name="grabando">Grabando…</string>
+    <string name="guardada">Nota guardada</string>
+    <string name="descartada">Grabación de menos de 1 s: descartada</string>
+    <string name="escuchando">Escuchando la última nota…</string>
+    <string name="fin_escucha">Fin de la nota</string>
+    <string name="error_grabar">No se pudo empezar a grabar</string>
+    <string name="sin_permiso">Sin permiso de micrófono no se puede grabar. Puedes activarlo en Ajustes › Aplicaciones › E4 Grabadora › Permisos.</string>
+    <string name="explicacion_titulo">Necesitamos el micrófono</string>
+    <string name="explicacion_texto">La app usa el micrófono solo mientras pulsas Grabar, para guardar tus notas de voz en el teléfono. Sin este permiso no puede grabar.</string>
+    <string name="continuar">Continuar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="ultima_nota">Última nota: %1$s (%2$s KB)</string>
+    <string name="sin_notas">Todavía no hay notas</string>
+    <string name="desc_nivel">Nivel del micrófono</string>
+</resources>

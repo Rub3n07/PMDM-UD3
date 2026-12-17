@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imagen"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:background="#E5D3C2"
+            android:contentDescription="@string/desc_imagen"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/txtInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/sin_foto" />
+
+        <Button
+            android:id="@+id/btnElegir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/elegir" />
+
+        <!-- Nivel 1 -->
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchGris"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/gris" />
+
+        <!-- Nivel 2 -->
+        <TextView
+            android:id="@+id/txtBrillo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+
+        <SeekBar
+            android:id="@+id/seekBrillo"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:contentDescription="@string/desc_brillo" />
+
+        <TextView
+            android:id="@+id/txtContraste"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <SeekBar
+            android:id="@+id/seekContraste"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:contentDescription="@string/desc_contraste" />
+
+        <Button
+            android:id="@+id/btnRotar"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/rotar" />
+
+        <!-- Reto -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/titulo_exportar"
+            android:textAppearance="?attr/textAppearanceHeadline6" />
+
+        <TextView
+            android:id="@+id/txtCalidad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <SeekBar
+            android:id="@+id/seekCalidad"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:contentDescription="@string/desc_calidad" />
+
+        <Button
+            android:id="@+id/btnComparar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/comparar" />
+
+        <TextView
+            android:id="@+id/txtComparativa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:textSize="13sp" />
+
+        <RadioGroup
+            android:id="@+id/grupoFormato"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:checkedButton="@+id/radioJpeg"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/radioJpeg"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="@string/jpeg" />
+
+            <RadioButton
+                android:id="@+id/radioPng"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="@string/png" />
+
+            <RadioButton
+                android:id="@+id/radioWebp"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="@string/webp" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/guardar" />
+    </LinearLayout>
+</ScrollView>
