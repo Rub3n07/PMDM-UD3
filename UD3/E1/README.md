@@ -9,7 +9,7 @@
 
 ## Captura
 
-![Captura de E1](Captura%20Ejercicio%201.png)
+![Captura de E1](Captura%20ejercicio%201.png)
 
 ## ¿Qué hace `setMaxStreams()`?
 
